@@ -22,7 +22,7 @@ const API_SECRET = process.env.CLOUDINARY_API_SECRET;
 
 // ── Folders to NEVER show in the gallery ─────────────────────────────────────
 // Update this list if you add more private folders to Cloudinary.
-const EXCLUDED_FOLDERS = new Set(['Do not use', 'Logos', 'Videos']);
+const EXCLUDED_FOLDERS = new Set(['do not use', 'logos', 'videos', 'eventstride']);
 
 // ── Display label overrides (Cloudinary folder name → gallery tab label) ──────
 const LABEL_OVERRIDES = {
@@ -125,7 +125,7 @@ async function main() {
   console.log('[fetch-gallery] Fetching root folders from Cloudinary...');
   const { folders } = await apiGet(`/v1_1/${CLOUD_NAME}/folders`);
 
-  const galleryFolders = (folders || []).filter(f => !EXCLUDED_FOLDERS.has(f.name));
+  const galleryFolders = (folders || []).filter(f => !EXCLUDED_FOLDERS.has(f.name.trim().toLowerCase()));
   console.log(`[fetch-gallery] Processing ${galleryFolders.length} gallery folders (${EXCLUDED_FOLDERS.size} excluded)`);
 
   const sections = [];
