@@ -1,0 +1,36 @@
+# GitHub Pages runs Jekyll on this repo. Everything listed here stays in the
+# repo (agents need it) but is NOT published to www.513sips.com.
+# The site publishes only the public pages, the tools 513Sips Books opens
+# (calculator, contract, quote, alcohol estimator) and Eddie's tools
+# (upload, LeadScout). tests/published-files.test.mjs checks this list.
+# One entry per line, no quotes, no wildcards. Folders end with a slash.
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - TEAMS.md
+  - README.md
+  - SEO_STRATEGY.md
+  - supabase-setup.sql
+  - index.html.backup
+  - website.html
+  - website/
+  - books/
+  - cincyscout/
+  - content/
+  - analysis/
+  - research/
+  - docs/
+  - src/
+  - tests/
+  - package.json
+  - netlify.toml
+  - fixes.css
+  - new-palette.css
+  - index-CQKPomAA.js
+  - index-geIqQ6H2.css
+  - scripts/fetch-gallery.js
+  - scripts/published-files.mjs
+  - tools/contract-template-word.txt
+  - tools/avatar.svg
+  - tools/leadscout/README.md
+  - node_modules/
